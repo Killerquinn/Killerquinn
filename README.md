@@ -2,23 +2,6 @@
 
 Backend developer passionate about building scalable and maintainable systems using Go.
 
-## 🧠 Tech Stack
+![Stats](https://github-readme-stats.vercel.app/api?username=ТВОЙ_НИК&show_icons=true&theme=tokyonight&hide_border=false)
 
-| Domain        | Stack                                                    |
-|---------------|----------------------------------------------------------|
-| Language      | Go (REST, gRPC, WebSocket)                               |
-| DB & Cache    | PostgreSQL, Redis, InMemoryCache                         |
-| MSG brokers   | Kafka, RabbitMQ                                          |
-| Testing       | testify, mockery                                         |
-| DevOps        | Docker, CI/CD                                            |
-| Observability | Prometheus, Grafana, Jaeger, Kibana                      |
-| Architecture  | Microservices, Monolith, Clean Architecture, SOLID       |
-| Tools & OS    | Git, Arch Linux (Hyprland)                               |
-| Cloud         | AWS S3                                                   |  
-| IDE's         | GoLand(main), VSCodium                                   |
-## 🚀 Current Goals
-- Writing production-ready gRPC microservices
-- Deepening knowledge of distributed systems
-- Practicing system design and observability
-
----
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ТВОЙ_НИК&layout=compact&theme=tokyonight&langs_count=6)
