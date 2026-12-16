@@ -10,7 +10,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Killerquinn&style=flat-square&color=70a5fd&label=profile+views" alt="views"/>
 <a href="https://t.me/whileimhere"><img src="https://img.shields.io/badge/Telegram-1a1b27?style=flat-square&logo=telegram&logoColor=70a5fd" alt="Telegram"/></a>
-<a href="https://www.linkedin.com/in/https://www.linkedin.com/in/artem-shylov-40b386341/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=flat-square&logo=linkedin&logoColor=70a5fd" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/artem-shylov-40b386341/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=flat-square&logo=linkedin&logoColor=70a5fd" alt="LinkedIn"/></a>
 <a href="https://otta.fans"><img src="https://img.shields.io/badge/🌐-otta.fans-1a1b27?style=flat-square&labelColor=1a1b27&color=1a1b27" alt="otta.fans"/></a></div>
 
 ---
@@ -25,7 +25,7 @@
 ### 🛠 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,python,ts,vue,postgres,redis,docker,linux,git,cloudflare&perline=10" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=go,rust,python,ts,vue,postgres,redis,docker,linux,git,cloudflare&perline=11" alt="stack"/>
 </p>
 
 ### 📊 Stats
@@ -37,10 +37,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Killerquinn&theme=tokyonight&hide_border=true&border_radius=10" alt="streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Killerquinn&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="activity graph"/>
 </p>
 
 ### 🐍 Contribution snake
