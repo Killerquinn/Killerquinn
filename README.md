@@ -32,8 +32,8 @@
 ### 📊 Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Killerquinn&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Killerquinn&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" alt="top langs"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=killerquinn&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=killerquinn&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6" alt="top langs"/>
 </p>
 
 <p align="center">
