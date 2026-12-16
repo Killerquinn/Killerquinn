@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:1a1b27,100:70a5fd&height=180&section=header&text=Hey,%20I'm%20Artem&fontSize=20&fontColor=c0caf5&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=180&section=header&text=Hey,%20while%20I'm%20here&fontSize=20&fontColor=c0caf5&animation=twinkling&fontAlignY=38" width="100%"/>
 
 <a href="https://github.com/Killerquinn">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=520&lines=Backend+developer+%E2%80%A2+Go;Embedded+stuff+in+Rust;Building+scalable+systems;Always+shipping+something" alt="Typing SVG"/>
